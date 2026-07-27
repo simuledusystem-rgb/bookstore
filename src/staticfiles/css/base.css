@@ -1,0 +1,19 @@
+/* static/css/base.css */
+h1 {
+color: rgb(252, 40, 181);
+}
+
+.bookcover {
+height: 300px;
+width: auto;
+animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
